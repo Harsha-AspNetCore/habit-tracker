@@ -108,6 +108,7 @@ def main() -> None:
             show_habits(habits, today)
         case _:
             print("Commands: add NAME, check NAME, show")
+            print("Example: uv run habits.py add Walk 30 minutes")
 
 
 if __name__ == "__main__":
