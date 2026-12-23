@@ -1,0 +1,9 @@
+# Rebuilt by uv and Python
+.venv/
+__pycache__/
+
+# Our own data
+habits.json
+
+# Secrets, such as API keys
+.env
