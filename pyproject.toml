@@ -1,0 +1,14 @@
+[project]
+name = "habit-tracker"
+version = "0.1.0"
+description = "Track daily habits and their streaks"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "rich>=15.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]
