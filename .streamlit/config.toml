@@ -1,0 +1,12 @@
+# The Habit Tracker's look. Streamlit reads this theme when the app starts.
+[theme]
+base = "light"
+primaryColor = "#047857"
+linkColor = "#047857"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f172a"
+borderColor = "#e2e8f0"
+baseRadius = "0.75rem"
+font = "system-ui, Segoe UI Variable Text, Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif"
+chartCategoricalColors = ["#047857"]
