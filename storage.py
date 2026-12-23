@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-DATA_FILE = Path(__file__).parent / "habits.json"
+DATA_FILE = Path.home() / "habits.json"
 
 
 def load_habits() -> list[dict]:

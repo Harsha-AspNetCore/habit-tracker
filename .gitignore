@@ -7,3 +7,8 @@ habits.json
 
 # Secrets, such as API keys
 .env
+
+# Made by PyInstaller
+build/
+dist/
+*.spec
