@@ -50,6 +50,22 @@ def current_streak(check_ins: list[str], today: date) -> int:
     return streak
 
 
+def best_streak(check_ins: list[str]) -> int:
+    """Return the longest number of days in a row with a check-in."""
+    days = {date.fromisoformat(text) for text in check_ins}
+    best = 0
+    for start in days:
+        if start - timedelta(days=1) in days:
+            continue
+        length = 0
+        day = start
+        while day in days:
+            length += 1
+            day += timedelta(days=1)
+        best = max(best, length)
+    return best
+
+
 def last_seven_days(check_ins: list[str], today: date) -> str:
     """Return the last seven days, oldest first, as check marks and dots."""
     start = today - timedelta(days=6)
