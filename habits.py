@@ -96,7 +96,7 @@ def main() -> None:
         case "check":
             habit = find_habit(habits, name)
             if habit is None:
-                print(f"No habit named {name}. Type show to see your habits.")
+                print(f"No habit named {name}. To add it, type: add {name}")
                 return
             check_in(habit, today)
             save_habits(habits)
