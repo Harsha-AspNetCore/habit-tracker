@@ -109,6 +109,7 @@ def main() -> None:
         case _:
             print("Commands: add NAME, check NAME, show")
             print("Example: uv run habits.py add Walk 30 minutes")
+            print("Then: uv run habits.py check Walk 30 minutes")
 
 
 if __name__ == "__main__":
