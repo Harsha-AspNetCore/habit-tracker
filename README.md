@@ -1,6 +1,6 @@
 # Habit Tracker
 
-Track daily habits and their streaks, in the terminal or in a desktop window.
+Track daily habits and their streaks, in the terminal, in a desktop window or in the browser.
 
 ![The show command with three habits](images/screenshot.png)
 
@@ -11,6 +11,11 @@ Track daily habits and their streaks, in the terminal or in a desktop window.
 - See the current streak of each habit
 - Show the last seven days in a colorful table
 - Use the desktop app, with best streaks and a seven-day view
+- Use the web app, with streak cards and a 30-day chart
+
+## Try it online
+
+[Open the web app](https://harsha-habits.streamlit.app). It's a demo: every visitor shares its habits, and it starts empty again whenever it restarts.
 
 ## Installation
 
@@ -29,6 +34,7 @@ uv run habits.py add Walk 30 minutes
 uv run habits.py check Walk 30 minutes
 uv run habits.py show
 uv run desktop.py
+uv run streamlit run web.py
 ```
 
 Your habits are saved in `habits.json`, in your home folder.
@@ -41,4 +47,4 @@ uv run pyinstaller --onefile --windowed --name HabitTracker desktop.py
 
 The program is then in `dist\HabitTracker.exe`.
 
-Built with Python and [rich](https://github.com/Textualize/rich).
+Built with Python, [rich](https://github.com/Textualize/rich) and [Streamlit](https://streamlit.io/).
